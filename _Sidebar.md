@@ -35,7 +35,7 @@
 
 ## Project Planning
 - [Project Roadmap](Roadmap)
-- [Epics & Trello Structure](Epics & Trello Structure)
+- [Epics & Trello Structure](https://github.com/ntxtthomas/trailhead-api/wiki/Epics-&-Trello-Structure)
 
 ---
 
