@@ -83,7 +83,6 @@ Potential future enhancements:
 - Advanced filters (e.g., camping, hiking trails, facilities)
 - Trip planner or itinerary builder
 - Weather and alert integrations
-- Stripe payments for premium features (optional)
 
 ---
 
