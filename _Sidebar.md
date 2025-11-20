@@ -35,7 +35,7 @@
 
 ## Project Planning
 - [Project Roadmap](Roadmap)
-- [Epics & Trello Structure](Project-Planning)
+- [Epics & Trello Structure](Epics & Trello Structure)
 
 ---
 
